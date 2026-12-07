@@ -1,0 +1,17 @@
+{
+  "models": {
+    "Random Forest": {
+      "MAE": 67.14,
+      "RMSE": 94.91,
+      "R2": 0.9948
+    },
+    "XGBoost": {
+      "MAE": 56.12,
+      "RMSE": 81.26,
+      "R2": 0.9962
+    }
+  },
+  "selected_model": "XGBoost",
+  "training_data": "synthetic demonstration data",
+  "test_rows": 1000
+}
